@@ -1,0 +1,33 @@
+[project]
+name = "rethinker-libero-occ"
+version = "0.1.0"
+description = "Task-scoped memory, local recovery and policy retention on LIBERO-Occ"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pydantic>=2,<3",
+    "requests>=2.31",
+    "pillow>=10",
+    "loguru>=0.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+experiments = ["networkx>=3", "scipy>=1.11", "safetensors", "pyyaml", "imageio", "h5py"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.setuptools.package-data]
+"forge.prompts" = ["*.md"]

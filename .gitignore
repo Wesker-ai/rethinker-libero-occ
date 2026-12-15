@@ -1,0 +1,35 @@
+# Local environment and build outputs
+.venv/
+.env
+.env.*
+!.env.example
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+dist/
+build/
+
+# Simulator assets, experiment archives and credentials stay outside Git
+/.ops/
+/.external/
+/models/
+/checkpoints/
+/results/
+/runs/
+/data/
+/third_party/
+*.log
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.np[yz]
+*.hdf5
+*.h5
+*.mp4
+*.pem
+*.key
+MUJOCO_LOG.TXT
