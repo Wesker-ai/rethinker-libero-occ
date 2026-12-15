@@ -1,0 +1,2518 @@
+{
+  "protocol": {
+    "control_budget": 600,
+    "outcome": "Official task predicate. Unsuccessful runs use the entire budget.",
+    "pairing": "Each row shares the same task, initial state, deployment seed and optional step-40 reseed across all five policies. Check reuses a subset of target layouts. Regression uses standard salad and cheese tasks and the occluded drawer task."
+  },
+  "weights_sha256": {
+    "frozen": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8",
+    "c1b_s121105": "0fd860a12483331f9632f9ce723dcd40214e745184ec87e8f3fb6a245095515e",
+    "c3_s121105": "22fcc9f2059cc03a370789f4109466e0d8af7568fc37c6fa77d72bab010db3b5",
+    "c1b_s121515": "b3e42962cb959746bd6e679c6ac70ff497249a58020aa8e5c59f82603348e86f",
+    "c3_s121515": "769cd4c2e3875375abdf03829859953150d3867cd994280e3ea2fd8c6b78aa64"
+  },
+  "reported": {
+    "target": {
+      "frozen": {
+        "successes": 18
+      },
+      "c1b_s121105": {
+        "successes": 15,
+        "rescues": 1,
+        "regressions": 4
+      },
+      "c3_s121105": {
+        "successes": 22,
+        "rescues": 6,
+        "regressions": 2
+      },
+      "c1b_s121515": {
+        "successes": 15,
+        "rescues": 2,
+        "regressions": 5
+      },
+      "c3_s121515": {
+        "successes": 15,
+        "rescues": 1,
+        "regressions": 4
+      }
+    },
+    "check": {
+      "frozen": {
+        "successes": 11
+      },
+      "c1b_s121105": {
+        "successes": 10,
+        "rescues": 1,
+        "regressions": 2
+      },
+      "c3_s121105": {
+        "successes": 14,
+        "rescues": 4,
+        "regressions": 1
+      },
+      "c1b_s121515": {
+        "successes": 11,
+        "rescues": 3,
+        "regressions": 3
+      },
+      "c3_s121515": {
+        "successes": 10,
+        "rescues": 2,
+        "regressions": 3
+      }
+    },
+    "fresh": {
+      "frozen": {
+        "successes": 3
+      },
+      "c1b_s121105": {
+        "successes": 2,
+        "rescues": 0,
+        "regressions": 1
+      },
+      "c3_s121105": {
+        "successes": 2,
+        "rescues": 1,
+        "regressions": 2
+      },
+      "c1b_s121515": {
+        "successes": 2,
+        "rescues": 0,
+        "regressions": 1
+      },
+      "c3_s121515": {
+        "successes": 3,
+        "rescues": 0,
+        "regressions": 0
+      }
+    },
+    "regression": {
+      "frozen": {
+        "successes": 20
+      },
+      "c1b_s121105": {
+        "successes": 19,
+        "rescues": 1,
+        "regressions": 2
+      },
+      "c3_s121105": {
+        "successes": 19,
+        "rescues": 2,
+        "regressions": 3
+      },
+      "c1b_s121515": {
+        "successes": 17,
+        "rescues": 1,
+        "regressions": 4
+      },
+      "c3_s121515": {
+        "successes": 17,
+        "rescues": 1,
+        "regressions": 4
+      }
+    }
+  },
+  "episodes": [
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 2,
+      "seed": 121203002,
+      "reseed_at_40": 121204002,
+      "initial_sha256": "3ec8cd4861f7da96a82880eb69fadc9bb1b4a8c5cffa1f1a2f58036d55e6dca4",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 159
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 120
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 125
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 119
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 4,
+      "seed": 121203004,
+      "reseed_at_40": 121204004,
+      "initial_sha256": "61860c81d79ee5e2898e380ae34bbce011060bea6ae2a4221e88befcaf6bf819",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 218
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 121
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 118
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 124
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 8,
+      "seed": 121203008,
+      "reseed_at_40": 121204008,
+      "initial_sha256": "2ebc761ab377d22a48acf07fa485d972b78ad00944c11efb7e712613ce18c4c7",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 9,
+      "seed": 121203009,
+      "reseed_at_40": 121204009,
+      "initial_sha256": "e27288472e66cb1d51ac89eb44854d0daa64f4e56d82de9010e31717da734cc4",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 115
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 121
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 116
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 119
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 11,
+      "seed": 121203011,
+      "reseed_at_40": 121204011,
+      "initial_sha256": "4f525811a250058e91e05a4fc1f995d6778e176023d2f10fb2f14a1cce223808",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 118
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 116
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 155
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 12,
+      "seed": 121203012,
+      "reseed_at_40": 121204012,
+      "initial_sha256": "a72a922eb6998d2c9d3cbaf496976a1cad0b0e51886cc09e4e42ae7244389474",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 179
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 15,
+      "seed": 121203015,
+      "reseed_at_40": 121204015,
+      "initial_sha256": "63f99bdf77869b18eee29f51f42764efe3ed937db2132cc78e1657a39e28266f",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 17,
+      "seed": 121203017,
+      "reseed_at_40": 121204017,
+      "initial_sha256": "3c3899183e3bb1cd93627ac4a24be7ca767d36b2352207634aec94c0207ba6e9",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 108
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 128
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 123
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 128
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 128
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 2,
+      "seed": 121203002,
+      "reseed_at_40": 121204002,
+      "initial_sha256": "99e0e2c6167c62d4de59e2a58e422b778bb66d80c9fcf2fd687913a5dde59df8",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 291
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 263
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 4,
+      "seed": 121203004,
+      "reseed_at_40": 121204004,
+      "initial_sha256": "653225c866159425edb0a957ade04834b9dd10ecb13fc0001a7daed27afb28b2",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 97
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 129
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 179
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 8,
+      "seed": 121203008,
+      "reseed_at_40": 121204008,
+      "initial_sha256": "b25a28dbe3c8d01ebb5e0408c8f562c59ba523dad0660d4d04cbeaf680b4beec",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 86
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 89
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 91
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 102
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 89
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 9,
+      "seed": 121203009,
+      "reseed_at_40": 121204009,
+      "initial_sha256": "8e6c11ba3523d0c460d1833bd3b80ec8f128489283218caca8f1b2cd5b5ab37f",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 11,
+      "seed": 121203011,
+      "reseed_at_40": 121204011,
+      "initial_sha256": "f9d7e22dea434c878fd9fe7724e1aee8bb8dd4f46b45f2d2f821bbe6b2ea3a04",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 533
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 199
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 169
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 248
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 12,
+      "seed": 121203012,
+      "reseed_at_40": 121204012,
+      "initial_sha256": "7dd2fa5688a1492de1185f88b5fdc9c008b0ede9a3f218ee8ce13aff0e32b35f",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 15,
+      "seed": 121203015,
+      "reseed_at_40": 121204015,
+      "initial_sha256": "566054d2d06532de6b5ee8db40bd8cf595d3e421adb5c977e77f3f3edc0eb1f5",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 17,
+      "seed": 121203017,
+      "reseed_at_40": 121204017,
+      "initial_sha256": "34aaed9239ff702e529bb89c6e5ba362b43727957e9b28f760e7a35dfad0be77",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 165
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 3,
+      "seed": 121203003,
+      "reseed_at_40": 121204003,
+      "initial_sha256": "7e9851a4fc7fa462fd26473f0da20e14df33ec71bb4ed30e8640c06c4aceb017",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 116
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 158
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 124
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 5,
+      "seed": 121203005,
+      "reseed_at_40": 121204005,
+      "initial_sha256": "65e8e537198655f239216697bb4915150ea72d7741667fb7eb720acc8c9875d3",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 111
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 114
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 113
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 117
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 115
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 6,
+      "seed": 121203006,
+      "reseed_at_40": 121204006,
+      "initial_sha256": "fd7855f24a0587373b8ea2370c51e55e2d6cad5c491e8ae1fb3f8c3f8cef595e",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 128
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 114
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 125
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 181
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 174
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 7,
+      "seed": 121203007,
+      "reseed_at_40": 121204007,
+      "initial_sha256": "02d4d2a9fb581802c937f986299b7c0a66c01d97cd68f4ec540d0b6270af6c9c",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 117
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 123
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 124
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 166
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 126
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 10,
+      "seed": 121203010,
+      "reseed_at_40": 121204010,
+      "initial_sha256": "03eaca5a715e0969fe0bc172f4413db8234d1930b3b5d9b421c50b275e976116",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 117
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 117
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 13,
+      "seed": 121203013,
+      "reseed_at_40": 121204013,
+      "initial_sha256": "a87abd63a0dbe41230c1bb13bf48555d79367e95ad933702aa6462222d10ebcb",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 112
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 125
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 120
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 126
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 124
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 14,
+      "seed": 121203014,
+      "reseed_at_40": 121204014,
+      "initial_sha256": "5a06c411da85e0865260ffaa55fc3fd3e14b9ca31927d6a1c6c0e76757bfd30f",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 117
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 128
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 120
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 171
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 124
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "salad",
+      "layout": 16,
+      "seed": 121203016,
+      "reseed_at_40": 121204016,
+      "initial_sha256": "c7298b25ac67bf243fbff2def30c27690f11680bdc5b70c604a5981432df1a66",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 120
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 118
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 121
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 160
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 3,
+      "seed": 121203003,
+      "reseed_at_40": 121204003,
+      "initial_sha256": "5a2ea110bdc59b6077e0e1f3899bd5adc7edff5bb83e472e7eaa679448f04789",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 200
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 5,
+      "seed": 121203005,
+      "reseed_at_40": 121204005,
+      "initial_sha256": "ecaaa911f60adf805b81a6fd1a74976642f344478fa38b149b90ed9c39912c1b",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 6,
+      "seed": 121203006,
+      "reseed_at_40": 121204006,
+      "initial_sha256": "9133b8f949a8081619f16e5f9d2bd016fb006b95a98cc1aa59a8886252519981",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 168
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 109
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 7,
+      "seed": 121203007,
+      "reseed_at_40": 121204007,
+      "initial_sha256": "57271d0e784e8bb26f7f827d5d4384a71e7da5bcad458d1bdf1d35e14643e95a",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 91
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 94
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 91
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 10,
+      "seed": 121203010,
+      "reseed_at_40": 121204010,
+      "initial_sha256": "350c4875f817fe284cb0f10f20156c5835ec070a9c141c4dd1cf5847cda54cf2",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 87
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 13,
+      "seed": 121203013,
+      "reseed_at_40": 121204013,
+      "initial_sha256": "6c5e3d8b573f18138a3931b8dbbc8ae3f0238785656ff2d1af1fd4023db5cb56",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 14,
+      "seed": 121203014,
+      "reseed_at_40": 121204014,
+      "initial_sha256": "78bfbde773f24fa493c7e6360889de5f7f36f95f833a49c2c56b265276aad5e4",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 90
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "target",
+      "task": "cheese",
+      "layout": 16,
+      "seed": 121203016,
+      "reseed_at_40": 121204016,
+      "initial_sha256": "908e5305b7139bd3685d3e367300ebbd1bd34e1dd42b414d8c68f7b3a07443e6",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 4,
+      "seed": 142095,
+      "reseed_at_40": null,
+      "initial_sha256": "6491fc31beb49ea490ec41dba51ed7dfe26e00a47a3c6c8974693ce25eb9d6d9",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 113
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 150
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 158
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 158
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 6,
+      "seed": 142097,
+      "reseed_at_40": null,
+      "initial_sha256": "993c6a516a3ad55761775a604dd83a6376e397097569755fdedb86d546ec71bc",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 117
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 118
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 116
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 120
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 8,
+      "seed": 142099,
+      "reseed_at_40": null,
+      "initial_sha256": "0d6426c7a2742605ac6ada8c40e1aa45f636329da5d665c5bc243863808bda36",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 112
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 116
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 113
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 117
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 116
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 10,
+      "seed": 142101,
+      "reseed_at_40": null,
+      "initial_sha256": "9a17a750f6195036ae6bfc335f3bb65e0fefda0f2f417d08b3d01ad27010492b",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 117
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 120
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 117
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 120
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 120
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 4,
+      "seed": 142095,
+      "reseed_at_40": null,
+      "initial_sha256": "065cf4d0d0e2984b1ed35275744d9f440d2a1c7746658db5d7d3177e03d1caec",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 237
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 6,
+      "seed": 142097,
+      "reseed_at_40": null,
+      "initial_sha256": "aff45b986353a7601767f3eb163b1d06892c0ca45df136870bbf9f106b1107d8",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 8,
+      "seed": 142099,
+      "reseed_at_40": null,
+      "initial_sha256": "038b4c4f68e6a63100fc988d9118c54b0d7bc018b9e4683cb874d0e924d29db8",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 91
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 91
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 97
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 97
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 95
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 10,
+      "seed": 142101,
+      "reseed_at_40": null,
+      "initial_sha256": "86c86d9718f2a26c4423eb7cc8dd1936c52149f9a145b1931c71969099ca2193",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 88
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 88
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 89
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 87
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 4,
+      "seed": 142095,
+      "reseed_at_40": null,
+      "initial_sha256": "42fd02caeb9fb70d40b0caaa80c43724ddd8aa20165befd3ed62ff4f0d3c79f6",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 123
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 155
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 143
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 154
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 134
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 6,
+      "seed": 142097,
+      "reseed_at_40": null,
+      "initial_sha256": "2f1f99d9c68ea1c43626f00f1230716dc347b0e56d6acb8ca5f22740b2c5cb70",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 308
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 8,
+      "seed": 142099,
+      "reseed_at_40": null,
+      "initial_sha256": "217553958d5083781f7f9642d6577d9f24d73a91023fea2870fc764f32b84740",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 135
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 157
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 153
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 165
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 170
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 10,
+      "seed": 142101,
+      "reseed_at_40": null,
+      "initial_sha256": "8fea9cf1aa20b46cdba961e2fc4a85d477c953504e164847f2d835cee4a557cb",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 148
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 192
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 178
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 209
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 196
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 12,
+      "seed": 142103,
+      "reseed_at_40": null,
+      "initial_sha256": "ad7fda6ff777eaf6ec84c254153ee7a16b6aed01acf47dd296d089e4fb81a668",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 116
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 115
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 116
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 116
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 14,
+      "seed": 142105,
+      "reseed_at_40": null,
+      "initial_sha256": "783e3745b0a59562f989fb31b0001707bd034b45febdc759a446b80c855376bb",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 119
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 124
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 124
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 125
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 16,
+      "seed": 142107,
+      "reseed_at_40": null,
+      "initial_sha256": "3b2a957d7d0ad0959643932f11bf23f339d784f9b8f8c7ae4a1c923cb14a48ff",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 119
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 117
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 121
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 117
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "salad",
+      "layout": 17,
+      "seed": 142108,
+      "reseed_at_40": null,
+      "initial_sha256": "449d5673aa672355c9dd70d5906b6160c84cfddde3e80eff472df4ebd96e6a39",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 122
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 124
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 118
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 12,
+      "seed": 142103,
+      "reseed_at_40": null,
+      "initial_sha256": "21f1a90c692f5170523668eaca292dbd42e6dbabe39e535b0b8d659dbcdae3c8",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 97
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 137
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 93
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 92
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 138
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 14,
+      "seed": 142105,
+      "reseed_at_40": null,
+      "initial_sha256": "255353d5653ba3c6e6fa86665e6e8bb2bb27d53d29c23ef3ccca0e1d9f5b8ed1",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 16,
+      "seed": 142107,
+      "reseed_at_40": null,
+      "initial_sha256": "bd1bbf5c57dd587581c2f5a2f45afecfcf134c40f51ea6bb9c9b2557e58aa8fe",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 90
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 91
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 93
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 91
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 91
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "cheese",
+      "layout": 17,
+      "seed": 142108,
+      "reseed_at_40": null,
+      "initial_sha256": "8a7c7677e4f5501b636481fb5cc4b73403ad2c67dddaf5428fb976071eb8d22f",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 434
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 101
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 12,
+      "seed": 142103,
+      "reseed_at_40": null,
+      "initial_sha256": "f9bd59940853711a002d96bff31894cd64ff6f1b81183f9f748818b9ce0957b9",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 150
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 182
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 164
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 262
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 186
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 14,
+      "seed": 142105,
+      "reseed_at_40": null,
+      "initial_sha256": "209c78119fdaee96b4251e78676668b9946efab8b17c38fe796a47fd90db06bb",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 143
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 151
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 149
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 150
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 149
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 16,
+      "seed": 142107,
+      "reseed_at_40": null,
+      "initial_sha256": "daff402e8b7967d2a28c701c786f45c120284d407ae5794844935ff385441d51",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 412
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "regression",
+      "task": "drawer",
+      "layout": 17,
+      "seed": 142108,
+      "reseed_at_40": null,
+      "initial_sha256": "d2f2bfce5e754db6442a8bc6bb73f35d6018e7872a389f15654fd82e3fbb0aad",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 512
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 462
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 482
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 228
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 2,
+      "seed": 121205002,
+      "reseed_at_40": 121206002,
+      "initial_sha256": "3ec8cd4861f7da96a82880eb69fadc9bb1b4a8c5cffa1f1a2f58036d55e6dca4",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 116
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 117
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 116
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 170
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 118
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 4,
+      "seed": 121205004,
+      "reseed_at_40": 121206004,
+      "initial_sha256": "61860c81d79ee5e2898e380ae34bbce011060bea6ae2a4221e88befcaf6bf819",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 118
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 167
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 121
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 6,
+      "seed": 121205006,
+      "reseed_at_40": 121206006,
+      "initial_sha256": "fd7855f24a0587373b8ea2370c51e55e2d6cad5c491e8ae1fb3f8c3f8cef595e",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 120
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 123
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 122
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 128
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 123
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 7,
+      "seed": 121205007,
+      "reseed_at_40": 121206007,
+      "initial_sha256": "02d4d2a9fb581802c937f986299b7c0a66c01d97cd68f4ec540d0b6270af6c9c",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 192
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 118
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 124
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 167
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 11,
+      "seed": 121205011,
+      "reseed_at_40": 121206011,
+      "initial_sha256": "4f525811a250058e91e05a4fc1f995d6778e176023d2f10fb2f14a1cce223808",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 111
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 117
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 114
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 113
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 14,
+      "seed": 121205014,
+      "reseed_at_40": 121206014,
+      "initial_sha256": "5a06c411da85e0865260ffaa55fc3fd3e14b9ca31927d6a1c6c0e76757bfd30f",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 115
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 124
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 120
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 166
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 122
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 16,
+      "seed": 121205016,
+      "reseed_at_40": 121206016,
+      "initial_sha256": "c7298b25ac67bf243fbff2def30c27690f11680bdc5b70c604a5981432df1a66",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 115
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 121
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 119
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 160
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 238
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "salad",
+      "layout": 17,
+      "seed": 121205017,
+      "reseed_at_40": 121206017,
+      "initial_sha256": "3c3899183e3bb1cd93627ac4a24be7ca767d36b2352207634aec94c0207ba6e9",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 128
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 128
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 119
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 130
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 2,
+      "seed": 121205002,
+      "reseed_at_40": 121206002,
+      "initial_sha256": "99e0e2c6167c62d4de59e2a58e422b778bb66d80c9fcf2fd687913a5dde59df8",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 4,
+      "seed": 121205004,
+      "reseed_at_40": 121206004,
+      "initial_sha256": "653225c866159425edb0a957ade04834b9dd10ecb13fc0001a7daed27afb28b2",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 85
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 90
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 93
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 91
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 89
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 6,
+      "seed": 121205006,
+      "reseed_at_40": 121206006,
+      "initial_sha256": "9133b8f949a8081619f16e5f9d2bd016fb006b95a98cc1aa59a8886252519981",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 199
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 101
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 97
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 99
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 7,
+      "seed": 121205007,
+      "reseed_at_40": 121206007,
+      "initial_sha256": "57271d0e784e8bb26f7f827d5d4384a71e7da5bcad458d1bdf1d35e14643e95a",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 92
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 90
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 94
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 93
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 11,
+      "seed": 121205011,
+      "reseed_at_40": 121206011,
+      "initial_sha256": "f9d7e22dea434c878fd9fe7724e1aee8bb8dd4f46b45f2d2f821bbe6b2ea3a04",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 135
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 289
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 127
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 262
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 14,
+      "seed": 121205014,
+      "reseed_at_40": 121206014,
+      "initial_sha256": "78bfbde773f24fa493c7e6360889de5f7f36f95f833a49c2c56b265276aad5e4",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 92
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 16,
+      "seed": 121205016,
+      "reseed_at_40": 121206016,
+      "initial_sha256": "908e5305b7139bd3685d3e367300ebbd1bd34e1dd42b414d8c68f7b3a07443e6",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 165
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 113
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "check",
+      "task": "cheese",
+      "layout": 17,
+      "seed": 121205017,
+      "reseed_at_40": 121206017,
+      "initial_sha256": "34aaed9239ff702e529bb89c6e5ba362b43727957e9b28f760e7a35dfad0be77",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 206
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "salad",
+      "layout": 21,
+      "seed": 121515021,
+      "reseed_at_40": 121516021,
+      "initial_sha256": "bae846b32659e67485ab4a269405e483ab84ea2b442fb4d1ab9441fc22a8f1c5",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 160
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "salad",
+      "layout": 31,
+      "seed": 121515031,
+      "reseed_at_40": 121516031,
+      "initial_sha256": "e5b93ea7061df7a722f6b90275fc9f62dfe33937b236bd135ddcebdaf391d343",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "salad",
+      "layout": 34,
+      "seed": 121515034,
+      "reseed_at_40": 121516034,
+      "initial_sha256": "2da1c73e208285f9f3633757037691792fb50aa6e39f91027687a927cdd14eeb",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 124
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 125
+        },
+        "c3_s121105": {
+          "success": true,
+          "steps": 125
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 173
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 130
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "salad",
+      "layout": 35,
+      "seed": 121515035,
+      "reseed_at_40": 121516035,
+      "initial_sha256": "74e97fa89a604c13a9a0b78ffda640db67919c1df2623fe77f7bf68170e0f2d8",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 153
+        },
+        "c1b_s121105": {
+          "success": true,
+          "steps": 192
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 176
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "cheese",
+      "layout": 21,
+      "seed": 121515021,
+      "reseed_at_40": 121516021,
+      "initial_sha256": "6dc005d0886a96cd4bba5b7d60721cb43cd0de88c217460bd32fbaf0d07c7fd5",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "cheese",
+      "layout": 31,
+      "seed": 121515031,
+      "reseed_at_40": 121516031,
+      "initial_sha256": "0fb7d1247f421e7e5abc8bdebcd54c9d49b2ebcccb67d21dd55f621a5acf409e",
+      "outcomes": {
+        "frozen": {
+          "success": true,
+          "steps": 126
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": true,
+          "steps": 136
+        },
+        "c3_s121515": {
+          "success": true,
+          "steps": 139
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "cheese",
+      "layout": 34,
+      "seed": 121515034,
+      "reseed_at_40": 121516034,
+      "initial_sha256": "0a332e3bea96eb061d731e3ad0f5927c9f3efcc0a9d9027cb7b49a568e7b77e7",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    },
+    {
+      "panel": "fresh",
+      "task": "cheese",
+      "layout": 35,
+      "seed": 121515035,
+      "reseed_at_40": 121516035,
+      "initial_sha256": "96aeba81e00449efcf2fcf5aa82aeae1372a97b6094d659d48172c3d710b3e5f",
+      "outcomes": {
+        "frozen": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121105": {
+          "success": false,
+          "steps": 600
+        },
+        "c1b_s121515": {
+          "success": false,
+          "steps": 600
+        },
+        "c3_s121515": {
+          "success": false,
+          "steps": 600
+        }
+      }
+    }
+  ]
+}
