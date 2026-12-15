@@ -110,6 +110,7 @@ def microwave(s, first, second):
         yield np.clip(a, -1, 1)
     if s.success():
         return
+    # 杯子已入炉就转去关门。否则从当前现场张爪退让并换示范，沿用剩余预算。
     if not m.read()["goals"][0]:
         # An unproductive pickup ends this simulation's own attempt early. All withdrawal and retry steps are real.
         for _ in range(14):

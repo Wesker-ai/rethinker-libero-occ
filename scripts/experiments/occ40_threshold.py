@@ -82,6 +82,7 @@ def settle(s, steps):
 
 
 def stable(checks):
+    # 末五步须持续满足目标，且双指不能同时接触同一目标物。预算不够验证五步也不计放稳。
     return len(checks) >= 5 and all(checks[-5:])
 
 

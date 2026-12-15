@@ -181,6 +181,7 @@ def trial(job):
                 }
                 if change:
                     backup = bank[alt]
+                    # 持物时按已抬升的高度接入另一段搬运。空手时用物体当前位姿重新对齐抓取起点。
                     if held:
                         # Match the achieved rise to the backup's witnessed early carry, preserving its grasp phase.
                         lo = int(backup["grip"])

@@ -292,6 +292,7 @@ def run_episode(
                 audit_before = save_observation(
                     output, "pause_before", obs, entry["instruction"], contract
                 )
+                # 刷新对照只丢弃未执行的动作，让策略在同一现场重新推理。此处不重设随机种子。
                 policy.reset()  # Inference cache only; never call environment.reset().
                 record["policy_reset_calls"] += 1
                 record["refresh_count"] += 1

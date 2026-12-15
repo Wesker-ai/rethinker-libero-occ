@@ -152,6 +152,7 @@ def warp(s, ref, mode, *, start_index=0, task_frame=None):
     hands = ref["hand"]
     orient = ref["handrot"]
     source = ref["pos"]
+    # 示范中手腕越靠近某个参考点，该点在新场景中的位姿变化对这一步的影响就越大。
     distance = np.linalg.norm(hands[:, None, :] - source, axis=-1)
     weights = np.exp(-(distance - distance.min(axis=1, keepdims=True)) / 0.045)
     weights /= weights.sum(axis=1, keepdims=True)
@@ -164,6 +165,7 @@ def warp(s, ref, mode, *, start_index=0, task_frame=None):
         if mode == "raw":
             yield a
             continue
+        # 只对六维腕姿做闭环纠偏，第七维沿用示范的开合时序。
         poserr = target[k] - sim.data.site_xpos[tcp]
         angerr = Rotation.from_matrix(ot[k] @ sim.data.site_xmat[tcp].reshape(3, 3).T).as_rotvec()
         action = a.copy()
