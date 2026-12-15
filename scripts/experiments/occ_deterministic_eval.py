@@ -88,6 +88,7 @@ def check(arm, panel, archive, task, layout, sha):
         # Same task and assets for every target panel, and identical layouts in A/B.
         anchor = read(prior.file("frozen", "confirmA", task, layout if panel == "check" else 2))
         fields = ["instruction", "task_name", "suite", "assets"]
+        # check 只换策略种子，须与原面板的初态和双视角逐项匹配。fresh 用新布局，另与本组冻结策略配对。
         if panel == "check":
             fields.extend(["initial", "observation", "setup_seed", "environment_seed"])
         for key in fields:
@@ -209,6 +210,7 @@ def score(students, panels):
         for arm in hashes:
             totals[key][arm] = sum(r["outcomes"][arm]["success"] for r in rows)
         for arm in students:
+            # 冻结基座衡量部署得失。同种子 C1b 对照衡量批次重排和梯度均衡的合并影响。
             control = "c1b_s" + arm.rsplit("_s", 1)[-1]
             bases = ["frozen"]
             if arm != control and control in hashes:

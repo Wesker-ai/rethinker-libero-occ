@@ -130,6 +130,7 @@ def source_bank(manifest, root):
         if kind not in SOURCES or row["episode"] in episode_ids or not row["official_success"]:
             raise ValueError(f"Invalid or duplicate training source {row['episode']}")
         episode_ids.add(row["episode"])
+        # 同现场的对照策略也成功时，只能算成功示范。学生救回还要核对失败策略的权重哈希。
         if kind == "rescue":
             if row.get("reference_kind") == "student_128":
                 if (
@@ -201,6 +202,7 @@ def observed_actions(sample, index, width):
         width = min(width, HORIZON)
     limit = index + (width + HORIZON - 1) // HORIZON
     valid = mask[index:limit].reshape(-1)[:width]
+    # 只取从决策点开始的连续有效前缀。跳过空位再拼接，会把交接后的动作配给旧观测。
     ends = np.flatnonzero(~valid)
     length = int(ends[0]) if len(ends) else len(valid)
     if length < 1:

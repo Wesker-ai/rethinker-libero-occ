@@ -152,6 +152,7 @@ class JointBatch:
             self.expected_hash[name] = h.hexdigest()
 
             def take(size, device):
+                # 噪声和流匹配时间跟随原始抽样序号，重排批次时每次抽样仍使用同一份随机输入。
                 tensor = tape[self.indices[self.calls[name]]]
                 shape = (size,) if isinstance(size, int) else tuple(size)
                 if tuple(tensor.shape) != shape or tensor.device != torch.device(device):
@@ -190,6 +191,7 @@ class JointBatch:
         # This changes each task's contribution to the direction of the combined
         # gradient. The trainer applies global clipping only after this merge.
         if self.equalize:
+            # 让两个任务的梯度等长后再相加。方向相反时仍会抵消，合并后的范数并不固定。
             target = (na + nb) / 2
             wa, wb = target / na, target / nb
         else:
