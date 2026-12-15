@@ -315,6 +315,7 @@ class HMSPlaybookStore:
                     if "rule" in proposal
                     else PromptDelta.model_validate(proposal)
                 )
+            # 先在副本上试用规则。HMS 回读确认正文和索引事实后，才替换在线版本。
             clone = self._clone()
             rule = (
                 clone.apply_delta(proposal)

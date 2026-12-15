@@ -271,6 +271,7 @@ class VerifiedPlaybook:
             or rule.contract.executor_version != previous.contract.executor_version
         ):
             raise ValueError("Local patch cannot change roles or executor")
+        # 适用场景可以减少，已有约束和反例必须保留，所以这两处的子集方向相反。
         if not set(rule.scope) <= set(previous.scope):
             raise ValueError("Restriction cannot broaden scope")
         for old, new, label in (
@@ -341,6 +342,7 @@ class VerifiedPlaybook:
                 for c in rule.citations
             ]
             card = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+            # 整张卡放不下就跳过，避免 Planner 只读到做法，却看不到使它失效的反例。
             if len("\n".join(parts + [card])) > max_chars:
                 omitted.append((rule_id, "whole_card_exceeds_budget"))
                 continue

@@ -29,6 +29,7 @@ def paired_effect(rows, baseline, alternative, conditions=()):
         if baseline not in controls or alternative not in controls:
             continue
         a, b = controls[baseline], controls[alternative]
+        # 回合初态相同仍可能在接管前走出不同轨迹，分叉时的物理现场也必须一致。
         if any(arm["checkpoint_sha256"] != row["checkpoint_sha256"] for arm in (a, b)):
             raise ValueError("continuations do not share a physical checkpoint")
         report["tried"].append(row["i"])
@@ -93,6 +94,7 @@ def compile_rules(rows, plan, proposals, features):
             for t in terms
         ):
             raise ValueError("unsupported physical predicate")
+        # 默认路线可能已由教师执行。用它作对照，才能单独衡量例外规则带来的收益。
         effect = paired_effect(rows, plan["default"], rule["route"], terms)
         reviews.append({"rule": rule, "effect": effect})
     viable = [r for r in reviews if r["effect"]["rescue"] and not r["effect"]["degrade"]]

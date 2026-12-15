@@ -37,6 +37,7 @@ def exception_route(default, source_ids, history, context, radius_m=0.055):
     """Switch only inside the radius of a verified paired rescue, before a nearer harm."""
     by_case = {}
     for r in history:
+        # 同一布局换个策略种子也可能改变成败。把示范编号留在组内，才能比较两条路线。
         key = (
             r.get("task"),
             r["layout"],
@@ -64,6 +65,7 @@ def exception_route(default, source_ids, history, context, radius_m=0.055):
             (win if a["stable"] else loss).append(distance)
         if win:
             # A closer counterexample narrows the region where switching is justified.
+            # 等距时保留默认示范。这里量的是场景特征距离，不能当作夹爪的安全间隙。
             margin = min([radius_m, *loss]) - min(win)
             if margin > 0:
                 margins[int(alternative)] = margin
