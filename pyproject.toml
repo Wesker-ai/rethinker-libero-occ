@@ -9,11 +9,12 @@ dependencies = [
     "requests>=2.31",
     "pillow>=10",
     "loguru>=0.7",
+    "pyyaml>=6",
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
-experiments = ["networkx>=3", "scipy>=1.11", "safetensors", "pyyaml", "imageio", "h5py"]
+test = ["pytest>=8", "safetensors"]
+experiments = ["networkx>=3", "scipy>=1.11", "safetensors", "imageio", "h5py"]
 
 [build-system]
 requires = ["setuptools>=68"]

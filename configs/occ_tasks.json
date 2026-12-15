@@ -1,0 +1,282 @@
+{
+  "occ_libero_10_00": {
+    "task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+    "task_id": "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+  },
+  "occ_libero_10_01": {
+    "task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+    "task_id": "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put both the cream cheese box and the butter in the basket"
+  },
+  "occ_libero_10_02": {
+    "task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+    "task_id": "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "turn on the stove and put the moka pot on it"
+  },
+  "occ_libero_10_03": {
+    "task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+    "task_id": "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put the black bowl in the bottom drawer of the cabinet and close it"
+  },
+  "occ_libero_10_04": {
+    "task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+    "task_id": "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+  },
+  "occ_libero_10_05": {
+    "task_name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+    "task_id": "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "pick up the book and place it in the back compartment of the caddy"
+  },
+  "occ_libero_10_06": {
+    "task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+    "task_id": "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+  },
+  "occ_libero_10_07": {
+    "task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+    "task_id": "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put both the alphabet soup and the cream cheese box in the basket"
+  },
+  "occ_libero_10_08": {
+    "task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+    "task_id": "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put both moka pots on the stove"
+  },
+  "occ_libero_10_09": {
+    "task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+    "task_id": "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+    "suite": "libero_10_occluded",
+    "variant": "occ",
+    "instruction": "put the yellow and white mug in the microwave and close it"
+  },
+  "occ_libero_goal_00": {
+    "task_name": "open_the_middle_drawer_of_the_cabinet",
+    "task_id": "libero_goal/open_the_middle_drawer_of_the_cabinet",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "open the middle drawer of the cabinet"
+  },
+  "occ_libero_goal_01": {
+    "task_name": "put_the_bowl_on_the_stove",
+    "task_id": "libero_goal/put_the_bowl_on_the_stove",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "put the bowl on the stove"
+  },
+  "occ_libero_goal_02": {
+    "task_name": "put_the_wine_bottle_on_top_of_the_cabinet",
+    "task_id": "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "put the wine bottle on top of the cabinet"
+  },
+  "occ_libero_goal_03": {
+    "task_name": "open_the_top_drawer_and_put_the_bowl_inside",
+    "task_id": "libero_goal/open_the_top_drawer_and_put_the_bowl_inside",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "open the top drawer and put the bowl inside"
+  },
+  "occ_libero_goal_04": {
+    "task_name": "put_the_bowl_on_top_of_the_cabinet",
+    "task_id": "libero_goal/put_the_bowl_on_top_of_the_cabinet",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "put the bowl on top of the cabinet"
+  },
+  "occ_libero_goal_05": {
+    "task_name": "push_the_plate_to_the_front_of_the_stove",
+    "task_id": "libero_goal/push_the_plate_to_the_front_of_the_stove",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "push the plate to the front of the stove"
+  },
+  "occ_libero_goal_06": {
+    "task_name": "put_the_cream_cheese_in_the_bowl",
+    "task_id": "libero_goal/put_the_cream_cheese_in_the_bowl",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "put the cream cheese in the bowl"
+  },
+  "occ_libero_goal_07": {
+    "task_name": "turn_on_the_stove",
+    "task_id": "libero_goal/turn_on_the_stove",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "turn on the stove"
+  },
+  "occ_libero_goal_08": {
+    "task_name": "put_the_bowl_on_the_plate",
+    "task_id": "libero_goal/put_the_bowl_on_the_plate",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "put the bowl on the plate"
+  },
+  "occ_libero_goal_09": {
+    "task_name": "put_the_wine_bottle_on_the_rack",
+    "task_id": "libero_goal/put_the_wine_bottle_on_the_rack",
+    "suite": "libero_goal_occluded",
+    "variant": "occ",
+    "instruction": "put the wine bottle on the rack"
+  },
+  "occ_libero_object_00": {
+    "task_name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the alphabet soup and place it in the basket"
+  },
+  "occ_libero_object_01": {
+    "task_name": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the cream cheese and place it in the basket"
+  },
+  "occ_libero_object_02": {
+    "task_name": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the salad dressing and place it in the basket"
+  },
+  "occ_libero_object_03": {
+    "task_name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the bbq sauce and place it in the basket"
+  },
+  "occ_libero_object_04": {
+    "task_name": "pick_up_the_ketchup_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the ketchup and place it in the basket"
+  },
+  "occ_libero_object_05": {
+    "task_name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the tomato sauce and place it in the basket"
+  },
+  "occ_libero_object_06": {
+    "task_name": "pick_up_the_butter_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_butter_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the butter and place it in the basket"
+  },
+  "occ_libero_object_07": {
+    "task_name": "pick_up_the_milk_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_milk_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the milk and place it in the basket"
+  },
+  "occ_libero_object_08": {
+    "task_name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the chocolate pudding and place it in the basket"
+  },
+  "occ_libero_object_09": {
+    "task_name": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+    "task_id": "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket",
+    "suite": "libero_object_occluded",
+    "variant": "occ",
+    "instruction": "pick up the orange juice and place it in the basket"
+  },
+  "occ_libero_spatial_00": {
+    "task_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+  },
+  "occ_libero_spatial_01": {
+    "task_name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl next to the ramekin and place it on the plate"
+  },
+  "occ_libero_spatial_02": {
+    "task_name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl from table center and place it on the plate"
+  },
+  "occ_libero_spatial_03": {
+    "task_name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl on the cookie box and place it on the plate"
+  },
+  "occ_libero_spatial_04": {
+    "task_name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate"
+  },
+  "occ_libero_spatial_05": {
+    "task_name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl on the ramekin and place it on the plate"
+  },
+  "occ_libero_spatial_06": {
+    "task_name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl next to the cookie box and place it on the plate"
+  },
+  "occ_libero_spatial_07": {
+    "task_name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl on the stove and place it on the plate"
+  },
+  "occ_libero_spatial_08": {
+    "task_name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl next to the plate and place it on the plate"
+  },
+  "occ_libero_spatial_09": {
+    "task_name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+    "task_id": "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+    "suite": "libero_spatial_occluded",
+    "variant": "occ",
+    "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate"
+  }
+}

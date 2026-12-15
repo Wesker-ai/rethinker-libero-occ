@@ -1,0 +1,22 @@
+{
+  "schema": "smolvla_executor_contract/v1",
+  "provenance": "lerobot/smolvla_libero@a24f1f380461b665158d52acd140152c79e8b36d; installed LeRobot0.6.0 LiberoProcessorStep audited; camera1/2 are checkpoint input feature keys; explicit clipping matches robosuite bounded normalized controller semantics and is logged",
+  "camera_map": {
+    "observation.images.camera1": "agentview_image",
+    "observation.images.camera2": "robot0_eye_in_hand_image"
+  },
+  "raw_image_size": [256, 256],
+  "image_size": [256, 256],
+  "image_transform": "rot180",
+  "state_fields": [
+    {"key": "robot0_eef_pos", "shape": [3], "transform": "identity"},
+    {"key": "robot0_eef_quat", "shape": [4], "transform": "quat_xyzw_to_axis_angle"},
+    {"key": "robot0_gripper_qpos", "shape": [2], "transform": "identity"}
+  ],
+  "action_semantics": "libero_osc_pose_delta_xyz_axisangle_gripper",
+  "normalization_mapping": {"VISUAL": "IDENTITY", "STATE": "MEAN_STD", "ACTION": "MEAN_STD"},
+  "nominal_action_low": [-1, -1, -1, -1, -1, -1, -1],
+  "nominal_action_high": [1, 1, 1, 1, 1, 1, 1],
+  "allow_outside_nominal_action_range": true,
+  "range_mode": "clip_to_env"
+}
